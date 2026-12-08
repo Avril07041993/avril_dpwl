@@ -45,13 +45,13 @@
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="<?= base_url('mobil_C/index') ?>" class="nav-link">
+                <a href="<?= base_url('Mobil_C/index') ?>" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Data Mobil</p>
                 </a>
               </li>
               <li class="nav-item">
-                <a href="<?= base_url('Penyewa_C009/index') ?>" class="nav-link">
+                <a href="<?= base_url('Penyewa_C019/index') ?>" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Data Penyewa</p>
                 </a>
@@ -128,3 +128,7 @@
 
         </ul>
       </nav>
+      <!-- /.sidebar-menu -->
+    </div>
+    <!-- /.sidebar -->
+  </aside>
