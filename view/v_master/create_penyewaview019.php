@@ -31,7 +31,7 @@
               <div class="col-md-6">
                 <div class="form-group">
                   <label>Username (User Pelanggan)</label>
-                  <input type="text" name="user_plg019" class="form-control" placeholder="Contoh: Budi123" required>
+                  <input type="text" name="user_plg019" class="form-control" placeholder="Contoh: Mamat22" required>
                 </div>
               </div>
               <div class="col-md-6">
@@ -52,13 +52,13 @@
               <div class="col-md-4">
                 <div class="form-group">
                   <label>Nama Lengkap</label>
-                  <input type="text" name="nm_lngkp019" class="form-control" placeholder="Contoh: Budi Santoso" required>
+                  <input type="text" name="nm_lngkp019" class="form-control" placeholder="Contoh: Mamat sadam" required>
                 </div>
               </div>
               <div class="col-md-4">
                 <div class="form-group">
                   <label>No. Handphone</label>
-                  <input type="text" name="no_hp019" class="form-control" placeholder="Contoh: 081234567890" required>
+                  <input type="text" name="no_hp019" class="form-control" placeholder="Contoh: 0822123456789" required>
                 </div>
               </div>
             </div>
